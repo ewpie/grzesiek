@@ -2,6 +2,7 @@ import './App.css';
 import Movie from './components/Movie';
 import Media from './components/Media';
 import ContactForm from './components/ContactForm';
+import ScrollTopButton from './components/ScrollTopButton';
 import { siteTexts, movies, medias } from './data';
 import bioFoto from './assets/bioFoto.jpg';
 
@@ -75,6 +76,7 @@ function App() {
                     </div>
                 </div>
             </footer>
+            <ScrollTopButton label={t.scrollTop} />
         </div>
     </>
 

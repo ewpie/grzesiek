@@ -495,8 +495,13 @@ a:active {
     width: 100%;
   }
 
+  .movie-slider {
+    height: min(100vw, 70vh);
+  }
+
   .slide {
     width: 680px;
+    height: min(100vw, 70vh);
   }
 
   .bio-left, .bio-right {
@@ -578,4 +583,36 @@ a:active {
 
 .gate-button {
   width: auto;
+}
+
+.btn-top {
+  position: fixed;
+  right: var(--m-margin);
+  bottom: var(--m-margin);
+  z-index: 20;
+  font-size: 40px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.5s;
+}
+
+.btn-top.visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.btn-top:hover {
+  opacity: 0.6;
+}
+
+@media screen and (max-width: 680px) {
+  .btn-top {
+    right: var(--s-margin);
+    bottom: var(--s-margin);
+    font-size: 32px;
+  }
 }
